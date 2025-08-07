@@ -1,0 +1,35 @@
+{
+  "name": "blog",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "blog",
+    "nodejs"
+  ],
+  "homepage": "https://github.com/Thuongle2112/nodejs_blog#readme",
+  "bugs": {
+    "url": "https://github.com/Thuongle2112/nodejs_blog/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Thuongle2112/nodejs_blog.git"
+  },
+  "license": "ISC",
+  "author": "lethuong",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "nodemon --inspect src/index.js",
+    "watch": "node-sass src/resources/scss/app.scss src/public/css/app.css -w",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "express-handlebars": "^8.0.3",
+    "morgan": "^1.10.1"
+  },
+  "devDependencies": {
+    "node-sass": "^9.0.0",
+    "nodemon": "^3.1.10"
+  }
+}
